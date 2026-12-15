@@ -1,0 +1,5 @@
+interface:
+  display_name: "Retro Pastel Portrait"
+  short_description: "把单人照或合影画成有纸纹和柔彩颗粒的复古人物插画，保留每个人的脸型与神态"
+  default_prompt: "用 $retro-pastel-portrait 将我上传的照片画成Retro Pastel Portrait，保留每个人的长相与神态。"
+
